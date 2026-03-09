@@ -11,7 +11,7 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 | Name | GitHub Account | Main Responsibilities |
 | :--- | :--- | :--- |
 | Yixiang Lu| Renshengwuqu | Programmer |
-| Yan Wei Hao | yanweihao136699-art | Art Designer, UI Creation |
+| Yan Wei Hao | yanweihao136699-art | Art Designer, UI Creation, SFX |
 
 ---
 
