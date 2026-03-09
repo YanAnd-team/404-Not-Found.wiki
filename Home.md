@@ -1,10 +1,5 @@
 # Welcome to page 404-Not-Found
 
-some text.
-
-<br>
-sssss
-
 ## **Project 1: Tank Trouble**
 
 ### Short Description
@@ -53,3 +48,39 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 - **Walls** have health points. They can be destroyed after sustaining enough bullet hits, changing the battlefield layout dynamically.
 - **Random power‑up spawns** appear at regular intervals in unoccupied cells.
 - The arena is enclosed; bullets bounce indefinitely until they time out.
+
+## Gameplay Mechanics
+
+### Core Rules
+1.  **Movement**: Tanks use **hull steering**. Left/right rotates the hull; up/down moves forward/backward in the direction the cannon points. This realistic control scheme adds depth.
+2.  **Combat**: Firing a bullet that ricochets off walls. Bullets disappear after a set time/distance. A tank is destroyed if hit by any bullet (including its own after a rebound).
+3.  **Destructible Environment**: Each wall segment has health. When reduced to zero, the wall is removed, opening new paths.
+4.  **Power‑ups**: Randomly spawn. Picking one grants a temporary advantage (see below).
+5.  **Collision**:
+    - Tanks cannot pass through walls.
+    - If two tanks collide, the **slower one is destroyed** (based on momentum).
+    - Friendly fire is **always on** – a bullet can hit any tank, including the shooter after a rebound.
+6.  **Round System**: Matches are played in rounds. The first player/team to win a set number of rounds (e.g., best of 5) wins the match.
+
+### Power‑ups
+| Power‑up | Effect | Duration |
+| :--- | :--- | :--- |
+| **Rapid Fire** | Increased firing rate. | 8 seconds |
+| **Multi‑shot** | Fires three bullets in a spread. | Next 3 shots |
+| **Shield** | Absorbs one hit. | Until used |
+| **Speed Boost** | Increased movement speed. | 8 seconds |
+| *Additional (optional)*: Laser (pierces walls), Homing Missile, etc. | | |
+
+### Game Objects & Events
+
+| Category | Object | Events | Actions |
+| :--- | :--- | :--- | :--- |
+| **Player** | Tank (controllable) | Key press (move/rotate) | Update position/rotation, play movement sound |
+| | | Fire key pressed | Create bullet at cannon position, play shot sound |
+| **Non‑Player** | AI Tank (single‑player) | Update per frame | Pathfind, aim, fire based on AI logic |
+| **Arena** | Wall | Bullet collides | Reduce wall health; if health ≤0, remove wall and play destruction effect; else bounce bullet |
+| | Boundary | Tank/bullet leaves arena | Prevent movement / destroy bullet |
+| **Items** | Power‑up spawner | Timer elapsed | Spawn random power‑up at random empty location |
+| | Power‑up pickup | Tank touches power‑up | Apply effect to tank, play pickup sound, despawn power‑up |
+| **Controller** | Game Manager | Round start/end | Manage score, respawn tanks, reset arena |
+| | Round Manager | Tank destroyed | Increase opponent score, check win condition, start next round if needed |
