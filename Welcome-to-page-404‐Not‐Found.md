@@ -69,7 +69,7 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | :--- | :--- | :--- |
 | **Rapid Fire** | Increased firing rate. | 8 seconds |
 | **Multi‑shot** | Fires three bullets in a spread. | Next 3 shots |
-| **Shield** | Absorbs one hit. | Until used |
+| **Shield** | Absorbs one hit. | Until used 10 seconds |
 | **Speed Boost** | Increased movement speed. | 8 seconds |
 | *Additional (optional)*: Laser (pierces walls), Homing Missile, etc. | | |
 
@@ -88,21 +88,19 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | | Round Manager | Tank destroyed | Increase opponent score, check win condition, start next round if needed |
 
 ## Controls
-- **Player 1 (Blue)**:
+- **Player 1**:
     - Move: **W / S** (forward/backward), **A / D** (rotate left/right)
-    - Fire: **G** (or **Q**, depending on version)
-- **Player 2 (Red)**:
+    - Fire: **Q**
+- **Player 2**:
     - Move: **Arrow Keys ↑/↓** (forward/backward), **←/→** (rotate)
     - Fire: **M** (or **/**)
-- **Player 3 (Green)**:
-    - Move: **T / G** (forward/backward), **F / H** (rotate)
-    - Fire: **R** (customizable)
-- **Player 4 (Yellow)**:
+- **Player 3**:
     - Move: **I / K** (forward/backward), **J / L** (rotate)
-    - Fire: **U** (customizable)
-- **Pause / Menu**: **Escape**
-
-*Note: Controls can be remapped in the settings menu.*
+    - Fire: **H** (customizable)
+- **Player 4**:
+    - Move and Rotate: Mouse
+    - Fire: **Left click**
+- **Pause / Menu**: **5**
 
 ---
 
@@ -115,8 +113,6 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 <img width="720" height="680" alt="WorkFlow" src="https://github.com/user-attachments/assets/2da849e7-0477-442a-b9b1-18b406404007" />
 
 ## HUD Analysis
-- **Top‑Left**: Player 1 status (tank icon, health/remaining lives, active power‑up icon).
-- **Top‑Right**: Player 2/3/4 status (similar).
 - **Bottom‑Center**: Current round number, match score (e.g., 2–1), and timer until next power‑up spawn.
 - **Center‑Screen (temporary)**: Kill feed messages (“Player 1 eliminated Player 2”).
 - **Power‑up Indicator**: When a player picks up a power‑up, an icon appears near their tank or in their status area with a duration bar.
@@ -140,23 +136,14 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | `MenuTheme.wav/ogg` | Upbeat, electronic – sets the arcade tone. | Main menu, mode select |
 | `BattleTheme.wav/ogg` | Intense, driving loop with mechanical beats. | During gameplay |
 | `VictoryFanfare.wav/ogg` | Short, triumphant brass. | Round win / match win screen |
-| `DefeatSting.wav/ogg` | Somber but short. | Round loss / match loss |
 
 ## Sound Effects (FX)
 | Sound | Description | Trigger Event |
 | :--- | :--- | :--- |
 | `TankMove.wav/ogg` | Continuous tread rumble. | While moving forward/backward |
-| `TankRotate.wav/ogg` | Gear grind. | When rotating hull |
 | `CannonFire.wav/ogg` | Deep “thump”. | Standard bullet fired |
-| `Ricochet.wav/ogg` | Sharp metallic ping. | Bullet hits a wall |
 | `WallBreak.wav/ogg` | Crumbling concrete. | Wall destroyed |
 | `Explosion.wav/ogg` | Medium explosion. | Tank destroyed |
-| `PowerUpPickup.wav/ogg` | Bright “ding”. | Tank collects power‑up |
-| `PowerUpSpawn.wav/ogg` | Ethereal hum. | Power‑up appears |
-| `UIClick.wav/ogg` | Soft click. | Any menu button press |
-| `CountdownBeep.wav/ogg` | Beep. | Round start countdown |
-
-*All audio files must be provided in both **WAV** and **OGG** formats.*
 
 ---
 
