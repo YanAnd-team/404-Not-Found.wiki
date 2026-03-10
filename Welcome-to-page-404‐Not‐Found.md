@@ -86,3 +86,53 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | | Power‑up pickup | Tank touches power‑up | Apply effect to tank, play pickup sound, despawn power‑up |
 | **Controller** | Game Manager | Round start/end | Manage score, respawn tanks, reset arena |
 | | Round Manager | Tank destroyed | Increase opponent score, check win condition, start next round if needed |
+
+## Controls
+- **Player 1 (Blue)**:
+    - Move: **W / S** (forward/backward), **A / D** (rotate left/right)
+    - Fire: **G** (or **Q**, depending on version)
+- **Player 2 (Red)**:
+    - Move: **Arrow Keys ↑/↓** (forward/backward), **←/→** (rotate)
+    - Fire: **M** (or **/**)
+- **Player 3 (Green)**:
+    - Move: **T / G** (forward/backward), **F / H** (rotate)
+    - Fire: **R** (customizable)
+- **Player 4 (Yellow)**:
+    - Move: **I / K** (forward/backward), **J / L** (rotate)
+    - Fire: **U** (customizable)
+- **Pause / Menu**: **Escape**
+
+*Note: Controls can be remapped in the settings menu.*
+
+---
+
+# UI
+
+## Menu Workflow
+
+## HUD Analysis
+- **Top‑Left**: Player 1 status (tank icon, health/remaining lives, active power‑up icon).
+- **Top‑Right**: Player 2/3/4 status (similar).
+- **Bottom‑Center**: Current round number, match score (e.g., 2–1), and timer until next power‑up spawn.
+- **Center‑Screen (temporary)**: Kill feed messages (“Player 1 eliminated Player 2”).
+- **Power‑up Indicator**: When a player picks up a power‑up, an icon appears near their tank or in their status area with a duration bar.
+
+## UI Sprite Sheet
+`[Image: UI_SpriteSheet.png]` – must contain:
+- Buttons: Start, Single Player, Multiplayer, Settings, Back, Next Round, etc.
+- Icons: Tank silhouettes (blue, red, green, yellow), power‑up icons (rapid fire, multi‑shot, shield, speed).
+- Status elements: Heart (life), bullet icon, timer bar.
+- Popup frames: Pause menu, round result panel.
+
+---
+
+# Audio
+
+## Music
+| Track | Description | Scene |
+| :--- | :--- | :--- |
+| `MenuTheme.wav/ogg` | Upbeat, electronic – sets the arcade tone. | Main menu, mode select |
+| `BattleTheme.wav/ogg` | Intense, driving loop with mechanical beats. | During gameplay |
+| `VictoryFanfare.wav/ogg` | Short, triumphant brass. | Round win / match win screen |
+| `DefeatSting.wav/ogg` | Somber but short. | Round loss / match loss |
+
