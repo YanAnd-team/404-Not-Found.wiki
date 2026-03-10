@@ -1,6 +1,4 @@
-# Welcome to page 404-Not-Found
-
-## **Project 1: Tank Trouble**
+# **Project 1: Tank Trouble**
 
 ### Short Description
 Tank Trouble is a fast‑paced arcade top‑down shooter where players command battle tanks inside destructible labyrinth arenas. Bullets ricochet off walls, power‑ups spawn randomly, and the environment evolves as walls are destroyed. Compete locally with up to four players in PvPvE or team battles. Simple controls hide deep strategic possibilities—master the ricochet, control power‑ups, and dominate the arena.
@@ -14,6 +12,8 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 | Yan Wei Hao | yanweihao136699-art | Art Designer, UI Creation, SFX |
 
 ---
+
+<br>
 
 # General Analysis
 
@@ -32,6 +32,8 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 - **Evolution**: Over the years, fan versions and sequels (Tank Trouble 2) added new weapons and multiplayer modes. **Tank Trouble** is a modern reimagining that expands the concept with destructible environments, local multiplayer for up to four players, team modes, and procedurally generated arenas, while keeping the core ricochet mechanic intact.
 
 ---
+
+<br>
 
 # Design
 
