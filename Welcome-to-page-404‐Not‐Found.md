@@ -106,6 +106,8 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 
 ---
 
+<br>
+
 # UI
 
 ## Menu Workflow
@@ -126,6 +128,8 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 
 ---
 
+<br>
+
 # Audio
 
 ## Music
@@ -135,5 +139,66 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | `BattleTheme.wav/ogg` | Intense, driving loop with mechanical beats. | During gameplay |
 | `VictoryFanfare.wav/ogg` | Short, triumphant brass. | Round win / match win screen |
 | `DefeatSting.wav/ogg` | Somber but short. | Round loss / match loss |
-| [SFX.mp3](https://github.com/user-attachments/files/25872380/diamond_tunes-cinematic-sound-effect-327618.mp3) | Short and | sesd |
 
+## Sound Effects (FX)
+| Sound | Description | Trigger Event |
+| :--- | :--- | :--- |
+| `TankMove.wav/ogg` | Continuous tread rumble. | While moving forward/backward |
+| `TankRotate.wav/ogg` | Gear grind. | When rotating hull |
+| `CannonFire.wav/ogg` | Deep “thump”. | Standard bullet fired |
+| `Ricochet.wav/ogg` | Sharp metallic ping. | Bullet hits a wall |
+| `WallBreak.wav/ogg` | Crumbling concrete. | Wall destroyed |
+| `Explosion.wav/ogg` | Medium explosion. | Tank destroyed |
+| `PowerUpPickup.wav/ogg` | Bright “ding”. | Tank collects power‑up |
+| `PowerUpSpawn.wav/ogg` | Ethereal hum. | Power‑up appears |
+| `UIClick.wav/ogg` | Soft click. | Any menu button press |
+| `CountdownBeep.wav/ogg` | Beep. | Round start countdown |
+
+*All audio files must be provided in both **WAV** and **OGG** formats.*
+
+---
+
+<br>
+
+# Art
+
+## Mood Analysis
+- **Art Style**: Minimalist / Vector‑inspired / Neon‑accented. Retains the clean lines of the original Flash game but with modern touches.
+- **Color Palette**: Dark backgrounds (dark grey/black) to make tanks and power‑ups pop. Walls are light grey with subtle grid lines. Tanks are brightly colored (blue, red, green, yellow) for easy identification. Power‑ups glow with vibrant colors (yellow for speed, cyan for shield, etc.).
+- **Tone**: Competitive, energetic, slightly cartoonish – no gore, just fun arcade action.
+
+## Sprite Sheets (PNG with transparency, power‑of‑two resolutions)
+
+### 1. Tank Sprites
+`Tank_Sprites.png` (e.g., 512x512)
+- **Rows**: One per player color (Blue, Red, Green, Yellow).
+- **Columns**: 4 frames – cannon up (default), cannon right, cannon down, cannon left (rotation animation).
+- **Additional row**: Explosion animation (4–8 frames).
+
+### 2. Power‑up Sprites
+`Powerup_Sprites.png` (e.g., 256x128)
+- Icons for each power‑up: Rapid Fire (three bullets), Multi‑shot (three small circles), Shield (bubble), Speed (lightning bolt). Also include a generic “?” for random spawn indicator.
+
+### 3. UI Elements
+`UI_Sprites.png` (as described in UI section).
+
+## Level Art (Tileset)
+`Arena_Tileset.png` (e.g., 512x512)
+- **Wall tiles**: 64x64 pixel square with metallic texture and rivets. Include undamaged, damaged (cracked), and almost‑destroyed variants if animated destruction is desired.
+- **Floor tiles**: Dark grey grid pattern.
+- **Spawn point markers**: Optional small “1”, “2”, etc., on the floor.
+- **Destructible wall indicator**: Maybe a slight overlay to show health.
+
+*All images must use power‑of‑two dimensions (e.g., 256x256, 512x128).*
+
+---
+
+<br>
+
+# References
+- Original Tank Trouble (Flash game, 2007) – Mads Purup & Mads Beier.
+- Tank Trouble 2 – expanded weapons and modes.
+- Student project examples (as provided in assignment):
+  - [https://github.com/RedPillStudios/Last-Resort-Project/wiki](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
+  - [https://github.com/nicobabot/OutZone_AlchemistStudio/wiki](https://github.com/nicobabot/OutZone_AlchemistStudio/wiki)
+  - [https://github.com/lFreecsc/Gunbird/wiki](https://github.com/lFreecsc/Gunbird/wiki)
