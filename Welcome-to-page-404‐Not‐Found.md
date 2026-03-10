@@ -8,8 +8,34 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 ## Team Members
 | Name | GitHub Account | Main Responsibilities |
 | :--- | :--- | :--- |
-| Yixiang Lu| Renshengwuqu | Programmer |
-| Yan Wei Hao | yanweihao136699-art | Art Designer, UI Creation, SFX |
+| Yixiang Lu| Renshengwuqu | Programming, Game Mechanics Implementation, Audio Integration, Sound Effects Sourcing |
+| Yan Wei Hao | yanweihao136699-art | Visual Asset Generation, UI/HUD Design, Sprite Creation |
+
+## Index
+1. [General Analysis](#general-analysis)
+    * [Genre](#genre)
+    * [Similar Games](#similar-games)
+    * [Game History](#game-history)
+2. [Design](#design)
+    * [Narrative Structure](#narrative-structure)
+    * [Arena Design](#arena-design)
+    * [Gameplay Mechanics](#gameplay-mechanics)
+      * [Core Rules](#core-rules)
+      * [Power‑ups](#powerups)
+      * [Game Objects & Events](#game-objects--events)
+    * [Controls](#controls)
+3. [UI](#ui)
+    * [Menu Workflow](#menu-workflow)
+    * [HUD Analysis](#hud-analysis)
+    * [UI Sprite Sheet](#ui-sprite-sheet)
+4. [Art](#art)
+    * [Mood Analysis](#mood-analysis)
+    * [Sprite Sheets](#sprite-sheets)
+      * [Tank Sprites](#1-tank-sprites)
+      * [Power‑up Sprites](#2-powerup-sprites)
+      * [UI Elements](#3-ui-elements)
+    * [Level Art](#level-art)
+5. [References](#references)
 
 ---
 
@@ -24,12 +50,10 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 ## Similar Games
 - **Original Tank Trouble** (browser game) – the direct inspiration.
 - **Battle City** – classic tank shooter with maze levels.
-- **Worms** – projectile ricochet and turn‑based strategy.
-- **Super Smash Bros.** (arena‑style combat with power‑ups).
 
 ## Game History
-- **Original Creators**: The original *Tank Trouble* was created by Danish developers **Mads Purup** and **Mads Beier** and released in **December 2007** as a Flash browser game. It became a worldwide hit on platforms like 4399 due to its simple yet addictive ricochet‑based combat.
-- **Evolution**: Over the years, fan versions and sequels (Tank Trouble 2) added new weapons and multiplayer modes. **Tank Trouble** is a modern reimagining that expands the concept with destructible environments, local multiplayer for up to four players, team modes, and procedurally generated arenas, while keeping the core ricochet mechanic intact.
+- **Original Creators**: The original *Tank Trouble* was created by Danish developer **Mads Purup** and released in **December 2007** as a Flash browser game. It became a worldwide hit on platforms like Y8 due to its simple yet addictive ricochet‑based combat.
+- **Evolution**: Over the years, fan versions and sequels, such as Tank Trouble 2, have added new weapons and multiplayer modes. **Tank Trouble: Steel Arena** is a reimagining that expands the concept with destructible environments, local support for up to four players, team modes, and procedurally generated arenas, all while keeping the core ricochet mechanic intact.
 
 ---
 
@@ -40,7 +64,7 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 ## Narrative Structure
 The game has no elaborate story. Players are tank commanders competing in a military training simulation called the *Steel Arena*. The arenas are procedurally generated labyrinths designed to test combat skills. The only two “characters” are the AI‑controlled opponent (in single‑player) or the other human players. Victory is determined by skill and adaptability.
 
-## Arena Design (instead of fixed levels)
+## Arena Design
 Maps are **procedurally generated** each match, ensuring no two games play the same. Generation parameters include:
 - **Maze complexity** (open areas vs. narrow corridors).
 - **Wall density** and initial destructibility.
@@ -67,11 +91,11 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 ### Power‑ups
 | Power‑up | Effect | Duration |
 | :--- | :--- | :--- |
-| **Rapid Fire** | Increased firing rate. | 8 seconds |
-| **Multi‑shot** | Fires three bullets in a spread. | Next 3 shots |
-| **Shield** | Absorbs one hit. | Until used 10 seconds |
-| **Speed Boost** | Increased movement speed. | 8 seconds |
-| *Additional (optional)*: Laser (pierces walls), Homing Missile, etc. | | |
+| **Rapid Fire** | Increased firing rate | 8 seconds |
+| **Shield** | Absorbs one hit | Until used 10 seconds |
+| **Speed Boost** | Increased movement speed | 8 seconds |
+| **Shotgun** | Fires three bullets in a spread | 8 seconds |
+| **Explosive** | Increases bullets damage range | Next 10 bullets |
 
 ### Game Objects & Events
 
@@ -81,9 +105,8 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | | | Fire key pressed | Create bullet at cannon position, play shot sound |
 | **Non‑Player** | AI Tank (single‑player) | Update per frame | Pathfind, aim, fire based on AI logic |
 | **Arena** | Wall | Bullet collides | Reduce wall health; if health ≤0, remove wall and play destruction effect; else bounce bullet |
-| | Boundary | Tank/bullet leaves arena | Prevent movement / destroy bullet |
 | **Items** | Power‑up spawner | Timer elapsed | Spawn random power‑up at random empty location |
-| | Power‑up pickup | Tank touches power‑up | Apply effect to tank, play pickup sound, despawn power‑up |
+| | Power‑up pickup | Tank touches power‑up | Apply effect to tank, despawn power‑up |
 | **Controller** | Game Manager | Round start/end | Manage score, respawn tanks, reset arena |
 | | Round Manager | Tank destroyed | Increase opponent score, check win condition, start next round if needed |
 
@@ -93,13 +116,13 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
     - Fire: **Q**
 - **Player 2**:
     - Move: **Arrow Keys ↑/↓** (forward/backward), **←/→** (rotate)
-    - Fire: **M** (or **/**)
+    - Fire: **SPACE**
 - **Player 3**:
     - Move: **I / K** (forward/backward), **J / L** (rotate)
-    - Fire: **H** (customizable)
+    - Fire: **H**
 - **Player 4**:
-    - Move and Rotate: Mouse
-    - Fire: **Left click**
+    - Move and Rotate: MOUSE
+    - Fire: **LEFT CLICK**
 - **Pause / Menu**: **5**
 
 ---
@@ -110,11 +133,10 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 
 ## Menu Workflow
 
-<img width="720" height="680" alt="WorkFlow" src="https://github.com/user-attachments/assets/2da849e7-0477-442a-b9b1-18b406404007" />
+<img width="512" height="512" alt="WorkFlow" src="https://github.com/user-attachments/assets/2da849e7-0477-442a-b9b1-18b406404007" />
 
 ## HUD Analysis
-- **Bottom‑Center**: Current round number, match score (e.g., 2–1), and timer until next power‑up spawn.
-- **Center‑Screen (temporary)**: Kill feed messages (“Player 1 eliminated Player 2”).
+- **Top‑Center**: Current round number, match score (e.g., 2–1).
 - **Power‑up Indicator**: When a player picks up a power‑up, an icon appears near their tank or in their status area with a duration bar.
 
 ## UI Sprite Sheet
@@ -131,19 +153,19 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 # Audio
 
 ## Music
-| Track | Description | Scene |
-| :--- | :--- | :--- |
-| `MenuTheme.wav/ogg` | Upbeat, electronic – sets the arcade tone. | Main menu, mode select |
-| `BattleTheme.wav/ogg` | Intense, driving loop with mechanical beats. | During gameplay |
-| `VictoryFanfare.wav/ogg` | Short, triumphant brass. | Round win / match win screen |
+| Track | Description | Scene | Source |
+| :--- | :--- | :--- | :-- |
+|  | Upbeat, electronic – sets the arcade tone. | Main menu, mode select |  |
+| `MenuTheme.wav/ogg` | Intense, driving loop with mechanical beats. | During gameplay |  |
+| `[Win.wav](https://github.com/user-attachments/files/25885912/Win.wav)` | Short, triumphant brass. | Round win / match win screen | [Pixabay](https://pixabay.com/es/sound-effects/musical-brass-fanfare-with-timpani-and-winchimes-reverberated-146260/) - by `u_ss015dykrt` |
 
 ## Sound Effects (FX)
-| Sound | Description | Trigger Event |
-| :--- | :--- | :--- |
-| `TankMove.wav/ogg` | Continuous tread rumble. | While moving forward/backward |
-| `CannonFire.wav/ogg` | Deep “thump”. | Standard bullet fired |
-| `WallBreak.wav/ogg` | Crumbling concrete. | Wall destroyed |
-| `Explosion.wav/ogg` | Medium explosion. | Tank destroyed |
+| Sound | Description | Trigger Event | Source |
+| :--- | :--- | :--- | :-- |
+| `[TankMove.wav](https://github.com/user-attachments/files/25885866/TankMove.wav)` | Continuous tread rumble. | While moving forward/backward | [mixkit.co](https://mixkit.co/free-sound-effects/tanks/) - "Very old war tank" |
+| `CannonFire.wav/ogg` | Deep “thump”. | Standard bullet fired |  |
+| `WallBreak.wav/ogg` | Crumbling concrete. | Wall destroyed |  |
+| `Explosion.wav/ogg` | Medium explosion. | Tank destroyed |  |
 
 ---
 
@@ -156,7 +178,7 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 - **Color Palette**: Dark backgrounds (dark grey/black) to make tanks and power‑ups pop. Walls are light grey with subtle grid lines. Tanks are brightly colored (blue, red, green, yellow) for easy identification. Power‑ups glow with vibrant colors (yellow for speed, cyan for shield, etc.).
 - **Tone**: Competitive, energetic, slightly cartoonish – no gore, just fun arcade action.
 
-## Sprite Sheets (PNG with transparency, power‑of‑two resolutions)
+## Sprite Sheets
 
 ### 1. Tank Sprites
 `Tank_Sprites.png` (e.g., 512x512)
@@ -171,14 +193,13 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 ### 3. UI Elements
 `UI_Sprites.png` (as described in UI section).
 
-## Level Art (Tileset)
+## Level Art
 `Arena_Tileset.png` (e.g., 512x512)
 - **Wall tiles**: 64x64 pixel square with metallic texture and rivets. Include undamaged, damaged (cracked), and almost‑destroyed variants if animated destruction is desired.
 - **Floor tiles**: Dark grey grid pattern.
 - **Spawn point markers**: Optional small “1”, “2”, etc., on the floor.
 - **Destructible wall indicator**: Maybe a slight overlay to show health.
 
-*All images must use power‑of‑two dimensions (e.g., 256x256, 512x128).*
 
 ---
 
