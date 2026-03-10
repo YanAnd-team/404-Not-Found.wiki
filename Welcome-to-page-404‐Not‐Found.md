@@ -135,4 +135,5 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | `BattleTheme.wav/ogg` | Intense, driving loop with mechanical beats. | During gameplay |
 | `VictoryFanfare.wav/ogg` | Short, triumphant brass. | Round win / match win screen |
 | `DefeatSting.wav/ogg` | Somber but short. | Round loss / match loss |
+| [SFX.mp3](https://github.com/user-attachments/files/25872380/diamond_tunes-cinematic-sound-effect-327618.mp3) | Short and | sesd |
 
