@@ -154,8 +154,8 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 ## Music
 | Track | Description | Scene | Source |
 | :--- | :--- | :--- | :-- |
-|  | Upbeat, electronic – sets the arcade tone. | Main menu, mode select |  |
-| `MenuTheme.wav/ogg` | Intense, driving loop with mechanical beats. | During gameplay |  |
+| `MenuTheme.wav/ogg` | Upbeat, electronic – sets the arcade tone. | Main menu, mode select |  |
+| [BattleSong.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/BattleSong.wav) / [BattleSong.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/BattleSong.ogg) | Intense, driving loop with mechanical beats. | During gameplay | [pixabay.com](https://pixabay.com/es/music/rock-symphonic-metal-01-436328/) - "Brass fanfare with timpani and winchimes, reverberated" by **u_ss015dykrt** |
 | [Win.wav](https://github.com/user-attachments/files/25885912/Win.wav) | Short, triumphant brass. | Round win / match win screen | [Pixabay](https://pixabay.com/es/sound-effects/musical-brass-fanfare-with-timpani-and-winchimes-reverberated-146260/) - by `u_ss015dykrt` |
 
 ## Sound Effects (FX)
