@@ -140,14 +140,16 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 <img width="512" height="512" alt="WorkFlow" src="https://github.com/user-attachments/assets/2da849e7-0477-442a-b9b1-18b406404007" />
 
 ## HUD Analysis
-- **Top‑Center**: Current round number, match score (e.g., 2–1).
+- **Top‑Center**: Current round number.
+- **Bottom-Center**: Each Players' match score (e.g., 2–1)
 - **Power‑up Indicator**: When a player picks up a power‑up, an icon appears near their tank or in their status area with a duration bar.
 
 ## UI Sprite Sheet
-`[Image: UI_SpriteSheet.png]` – must contain:
-- Buttons: Start, Single Player, Multiplayer, Settings, Back, Next Round, etc.
+- <img width="256" height="16" alt="UI1" src="https://github.com/user-attachments/assets/64855ef5-9e27-442d-a1cf-c7499a85fd66" /> Start
+- Settings
+- Single Player
+- Multiplayer, Back, Next Round, etc.
 - Icons: Tank silhouettes (blue, red, green, yellow), power‑up icons (rapid fire, multi‑shot, shield, speed).
-- Status elements: Heart (life), bullet icon, timer bar.
 - Popup frames: Pause menu, round result panel.
 
 ---
@@ -178,34 +180,48 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 # Art
 
 ## Mood Analysis
-- **Art Style**: Minimalist / Vector‑inspired / Neon‑accented. Retains the clean lines of the original Flash game but with modern touches.
-- **Color Palette**: Dark backgrounds (dark grey/black) to make tanks and power‑ups pop. Walls are light grey with subtle grid lines. Tanks are brightly colored (blue, red, green, yellow) for easy identification. Power‑ups glow with vibrant colors (yellow for speed, cyan for shield, etc.).
-- **Tone**: Competitive, energetic, slightly cartoonish – no gore, just fun arcade action.
+The art style combines industrial steel aesthetics with pixel art. The environment (walls, floors) uses a grayish, muted palette to emphasize a cold, metallic arena. Tanks and power‑ups feature brighter colors for contrast and readability. Power‑up icons are designed with a smooth outer circle and pixel‑art interior. 
 
 ## Sprite Sheets
 
 ### 1. Tank Sprites
 * <img width="128" height="128" alt="Tank3" src="https://github.com/user-attachments/assets/ca341c81-4af4-4edb-bd9f-8f2c3ee5301c" />
 
+<br>
+
 * <img width="128" height="128" alt="Tank6" src="https://github.com/user-attachments/assets/f61fb712-0070-4f8b-9137-5836862aad22" />
+
+<br>
 
 * <img width="128" height="128" alt="Tank5" src="https://github.com/user-attachments/assets/c0b12a54-0ebe-4832-998f-5924d31f182c" />
 
 ### 2. Power‑up Sprites
 - <img width="128" height="128" alt="Rapid Fire" src="https://github.com/user-attachments/assets/908c1f32-b0c7-4b79-8973-10d526eaeaa0" /> **Rapid Fire**
 
+<br>
+
 - <img width="128" height="128" alt="Shield" src="https://github.com/user-attachments/assets/64e07735-d598-44b4-a477-3333694f3196" /> **Shield**
+
+<br>
 
 - <img width="128" height="128" alt="Speed Boost" src="https://github.com/user-attachments/assets/777208c4-4795-4929-a041-1e8664cae5e3" /> **Speed Boost**
 
+<br>
+
 - <img width="128" height="128" alt="Shotgun" src="https://github.com/user-attachments/assets/b3955453-9671-4a89-838b-b75dcef0c6f2" /> **Shotgun**
 
+<br>
+
 - <img width="128" height="128" alt="Explosive" src="https://github.com/user-attachments/assets/7773b1b4-033a-48df-b3c0-9e9b592213fb" /> **Explosive**
+
+<br>
 
 - <img width="128" height="128" alt="Ghost Shell" src="https://github.com/user-attachments/assets/0a8bb103-12b7-4a04-a27f-4ed2133a3b01" /> **Ghost Shell**
 
 ## Level Art
 - <img width="64" height="64" alt="Block2" src="https://github.com/user-attachments/assets/b4b1751c-e5a2-416d-828a-b26d64615176" /> **Normal Wall**
+
+<br>
 
 - <img width="64" height="64" alt="Block3" src="https://github.com/user-attachments/assets/d20caa17-7aff-4218-9d46-15a7202437d9" /> **Reinforced Wall**
 
