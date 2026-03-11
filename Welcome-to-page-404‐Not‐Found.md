@@ -84,18 +84,17 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 4.  **Power‑ups**: Randomly spawn. Picking one grants a temporary advantage (see below).
 5.  **Collision**:
     - Tanks cannot pass through walls.
-    - If two tanks collide, the **slower one is destroyed** (based on momentum).
     - Friendly fire is **always on** – a bullet can hit any tank, including the shooter after a rebound.
 6.  **Round System**: Matches are played in rounds. The first player/team to win a set number of rounds (e.g., best of 5) wins the match.
 
 ### Power‑ups
 | Power‑up | Effect | Duration |
 | :--- | :--- | :--- |
-| **Rapid Fire** | Increased firing rate | 8 seconds |
-| **Shield** | Absorbs one hit | Until used 10 seconds |
-| **Speed Boost** | Increased movement speed | 8 seconds |
-| **Shotgun** | Fires three bullets in a spread | 8 seconds |
-| **Explosive** | Increases bullets damage range | Next 10 bullets |
+| **Rapid Fire** | Increased firing rate | 10 seconds |
+| **Shield** | Rebound bullets | 15 seconds |
+| **Speed Boost** | Increased movement speed | 10 seconds |
+| **Shotgun** | Fires 5 bullets in a spread | 10 shots |
+| **Explosive** | Increases bullets damage range | 10 shots |
 
 ### Game Objects & Events
 
