@@ -36,7 +36,6 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
     * [Sprite Sheets](#sprite-sheets)
       * [Tank Sprites](#1-tank-sprites)
       * [Power‑up Sprites](#2-powerup-sprites)
-      * [UI Elements](#3-ui-elements)
     * [Level Art](#level-art)
 6. [References](#references)
 
@@ -183,24 +182,18 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 ## Sprite Sheets
 
 ### 1. Tank Sprites
-`Tank_Sprites.png` (e.g., 512x512)
-- **Rows**: One per player color (Blue, Red, Green, Yellow).
-- **Columns**: 4 frames – cannon up (default), cannon right, cannon down, cannon left (rotation animation).
-- **Additional row**: Explosion animation (4–8 frames).
+* <img width="128" height="128" alt="Tank3" src="https://github.com/user-attachments/assets/ca341c81-4af4-4edb-bd9f-8f2c3ee5301c" />
+* <img width="128" height="128" alt="Tank6" src="https://github.com/user-attachments/assets/f61fb712-0070-4f8b-9137-5836862aad22" />
+* <img width="128" height="128" alt="Tank5" src="https://github.com/user-attachments/assets/c0b12a54-0ebe-4832-998f-5924d31f182c" />
 
 ### 2. Power‑up Sprites
 `Powerup_Sprites.png` (e.g., 256x128)
 - Icons for each power‑up: Rapid Fire (three bullets), Multi‑shot (three small circles), Shield (bubble), Speed (lightning bolt). Also include a generic “?” for random spawn indicator.
 
-### 3. UI Elements
-`UI_Sprites.png` (as described in UI section).
-
 ## Level Art
 `Arena_Tileset.png` (e.g., 512x512)
 - **Wall tiles**: 64x64 pixel square with metallic texture and rivets. Include undamaged, damaged (cracked), and almost‑destroyed variants if animated destruction is desired.
 - **Floor tiles**: Dark grey grid pattern.
-- **Spawn point markers**: Optional small “1”, “2”, etc., on the floor.
-- **Destructible wall indicator**: Maybe a slight overlay to show health.
 
 
 ---
@@ -209,8 +202,4 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 
 # References
 - Original Tank Trouble (Flash game, 2007) – Mads Purup & Mads Beier.
-- Tank Trouble 2 – expanded weapons and modes.
-- Student project examples (as provided in assignment):
-  - [https://github.com/RedPillStudios/Last-Resort-Project/wiki](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
-  - [https://github.com/nicobabot/OutZone_AlchemistStudio/wiki](https://github.com/nicobabot/OutZone_AlchemistStudio/wiki)
-  - [https://github.com/lFreecsc/Gunbird/wiki](https://github.com/lFreecsc/Gunbird/wiki)
+- History of Tank Trouble: https://tanktrouble-tank-game.fandom.com/wiki/TankTrouble
