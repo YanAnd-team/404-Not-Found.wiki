@@ -157,15 +157,15 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | :--- | :--- | :--- | :-- |
 |  | Upbeat, electronic – sets the arcade tone. | Main menu, mode select |  |
 | `MenuTheme.wav/ogg` | Intense, driving loop with mechanical beats. | During gameplay |  |
-| `[Win.wav](https://github.com/user-attachments/files/25885912/Win.wav)` | Short, triumphant brass. | Round win / match win screen | [Pixabay](https://pixabay.com/es/sound-effects/musical-brass-fanfare-with-timpani-and-winchimes-reverberated-146260/) - by `u_ss015dykrt` |
+| [Win.wav](https://github.com/user-attachments/files/25885912/Win.wav) | Short, triumphant brass. | Round win / match win screen | [Pixabay](https://pixabay.com/es/sound-effects/musical-brass-fanfare-with-timpani-and-winchimes-reverberated-146260/) - by `u_ss015dykrt` |
 
 ## Sound Effects (FX)
 | Sound | Description | Trigger Event | Source |
 | :--- | :--- | :--- | :-- |
-| `[TankMove.wav](https://github.com/user-attachments/files/25885866/TankMove.wav)` | Continuous tread rumble. | While moving forward/backward | [mixkit.co](https://mixkit.co/free-sound-effects/tanks/) - "Very old war tank" |
-| `CannonFire.wav/ogg` | Deep “thump”. | Standard bullet fired |  |
-| `WallBreak.wav/ogg` | Crumbling concrete. | Wall destroyed |  |
-| `Explosion.wav/ogg` | Medium explosion. | Tank destroyed |  |
+| [TankMove.wav](https://github.com/user-attachments/files/25885866/TankMove.wav) | Continuous tread rumble. | While moving forward/backward | [mixkit.co](https://mixkit.co/free-sound-effects/tanks/) - "Very old war tank" |
+| [TankShot.wav](https://github.com/user-attachments/files/25886042/TankShot.wav) | Deep “thump”. | Standard bullet fired | [soundbible.com](https://soundbible.com/909-Cannon.html) - "Cannon" by **nps.gov** |
+| [WallBreak.wav](https://github.com/user-attachments/files/25886116/WallBreak.wav) | A mini-explosion. | Wall destroyed | [pixabay.com](https://pixabay.com/es/sound-effects/horror-explosion-with-debris-494320/) - "Explosion with Debris" by **DRAGON-STUDIO** |
+| [TankDie.wav](https://github.com/user-attachments/files/25886364/TankDie.wav) | Medium explosion. | Tank destroyed | [soundbible.com](https://soundbible.com/2075-RPG-Plus-Shrapnel.html) - "RPG Plus Shrapnel" by **Mike Koenig** |
 
 ---
 
