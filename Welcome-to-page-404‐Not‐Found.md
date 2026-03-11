@@ -28,14 +28,17 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
     * [Menu Workflow](#menu-workflow)
     * [HUD Analysis](#hud-analysis)
     * [UI Sprite Sheet](#ui-sprite-sheet)
-4. [Art](#art)
+4. [Audio](#audio)
+  * [Music](#music)
+  * [Sound Effects](#sound-effects)
+5. [Art](#art)
     * [Mood Analysis](#mood-analysis)
     * [Sprite Sheets](#sprite-sheets)
       * [Tank Sprites](#1-tank-sprites)
       * [Power‑up Sprites](#2-powerup-sprites)
       * [UI Elements](#3-ui-elements)
     * [Level Art](#level-art)
-5. [References](#references)
+6. [References](#references)
 
 ---
 
@@ -158,7 +161,7 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | [BattleSong.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/BattleSong.wav) / [BattleSong.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/BattleSong.ogg) | Intense, driving loop with mechanical beats. | During gameplay | [pixabay.com](https://pixabay.com/es/music/rock-symphonic-metal-01-436328/) - "Brass fanfare with timpani and winchimes, reverberated" by **u_ss015dykrt** |
 | [Win.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Win.wav) / [Win.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Win.ogg) | Short, triumphant brass. | Round win / match win screen | [Pixabay](https://pixabay.com/es/sound-effects/musical-brass-fanfare-with-timpani-and-winchimes-reverberated-146260/) - "Brass fanfare with timpani and winchimes, reverberated" by **u_ss015dykrt** |
 
-## Sound Effects (FX)
+## Sound Effects
 | Sound | Description | Trigger Event | Source |
 | :--- | :--- | :--- | :-- |
 | [TankMove.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/TankMove.wav) / [TankMove.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/TankMove.ogg) | Continuous tread rumble. | While moving forward/backward | [mixkit.co](https://mixkit.co/free-sound-effects/tanks/) - "Very old war tank" |
