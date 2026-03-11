@@ -141,16 +141,29 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 
 ## HUD Analysis
 - **Top‑Center**: Current round number.
-- **Bottom-Center**: Each Players' match score (e.g., 2–1)
+- **Bottom-Center**: Each Player's match score (e.g., 2–1)
 - **Power‑up Indicator**: When a player picks up a power‑up, an icon appears near their tank or in their status area with a duration bar.
 
 ## UI Sprite Sheet
-- <img width="256" height="16" alt="UI1" src="https://github.com/user-attachments/assets/64855ef5-9e27-442d-a1cf-c7499a85fd66" /> Start
-- Settings
+- Start
+<img width="256" height="16" alt="UI1" src="https://github.com/user-attachments/assets/64855ef5-9e27-442d-a1cf-c7499a85fd66" /> 
+
+- Menu Settings
+<img width="256" height="16" alt="UI2" src="https://github.com/user-attachments/assets/84476d18-6147-49f8-b77c-ccc4fae5a83d" /> 
+
+- In-Game Settings
+<img width="64" height="64" alt="Setting" src="https://github.com/user-attachments/assets/2d49db34-09e9-471b-bc92-de7e560549d8" />
+
 - Single Player
-- Multiplayer, Back, Next Round, etc.
-- Icons: Tank silhouettes (blue, red, green, yellow), power‑up icons (rapid fire, multi‑shot, shield, speed).
-- Popup frames: Pause menu, round result panel.
+<img width="256" height="16" alt="UI4" src="https://github.com/user-attachments/assets/1f2989a6-dcbc-4ff3-9f96-b4e18790f527" />
+
+- Multiplayer
+<img width="256" height="20" alt="UI12" src="https://github.com/user-attachments/assets/c1fd588c-1a20-4351-b1c3-19b91712fe2f" />
+
+- Back
+<img width="256" height="27" alt="UI13" src="https://github.com/user-attachments/assets/109d1529-f7f8-4d1f-84ed-9f53b247314c" />
+
+
 
 ---
 
@@ -196,34 +209,30 @@ The art style combines industrial steel aesthetics with pixel art. The environme
 * <img width="128" height="128" alt="Tank5" src="https://github.com/user-attachments/assets/c0b12a54-0ebe-4832-998f-5924d31f182c" />
 
 ### 2. Power‑up Sprites
-- <img width="128" height="128" alt="Rapid Fire" src="https://github.com/user-attachments/assets/908c1f32-b0c7-4b79-8973-10d526eaeaa0" /> **Rapid Fire**
+- Rapid Fire
+<img width="128" height="128" alt="Rapid Fire" src="https://github.com/user-attachments/assets/908c1f32-b0c7-4b79-8973-10d526eaeaa0" />
 
-<br>
+- Shield
+<img width="128" height="128" alt="Shield" src="https://github.com/user-attachments/assets/64e07735-d598-44b4-a477-3333694f3196" />
 
-- <img width="128" height="128" alt="Shield" src="https://github.com/user-attachments/assets/64e07735-d598-44b4-a477-3333694f3196" /> **Shield**
+- Speed Boost
+<img width="128" height="128" alt="Speed Boost" src="https://github.com/user-attachments/assets/777208c4-4795-4929-a041-1e8664cae5e3" />
 
-<br>
+- Shotgun
+<img width="128" height="128" alt="Shotgun" src="https://github.com/user-attachments/assets/b3955453-9671-4a89-838b-b75dcef0c6f2" />
 
-- <img width="128" height="128" alt="Speed Boost" src="https://github.com/user-attachments/assets/777208c4-4795-4929-a041-1e8664cae5e3" /> **Speed Boost**
+- Explosive
+<img width="128" height="128" alt="Explosive" src="https://github.com/user-attachments/assets/7773b1b4-033a-48df-b3c0-9e9b592213fb" /> 
 
-<br>
-
-- <img width="128" height="128" alt="Shotgun" src="https://github.com/user-attachments/assets/b3955453-9671-4a89-838b-b75dcef0c6f2" /> **Shotgun**
-
-<br>
-
-- <img width="128" height="128" alt="Explosive" src="https://github.com/user-attachments/assets/7773b1b4-033a-48df-b3c0-9e9b592213fb" /> **Explosive**
-
-<br>
-
-- <img width="128" height="128" alt="Ghost Shell" src="https://github.com/user-attachments/assets/0a8bb103-12b7-4a04-a27f-4ed2133a3b01" /> **Ghost Shell**
+- Ghost Shell
+<img width="128" height="128" alt="Ghost Shell" src="https://github.com/user-attachments/assets/0a8bb103-12b7-4a04-a27f-4ed2133a3b01" />
 
 ## Level Art
-- <img width="64" height="64" alt="Block2" src="https://github.com/user-attachments/assets/b4b1751c-e5a2-416d-828a-b26d64615176" /> **Normal Wall**
+- Normal Wall
+<img width="64" height="64" alt="Block2" src="https://github.com/user-attachments/assets/b4b1751c-e5a2-416d-828a-b26d64615176" />
 
-<br>
-
-- <img width="64" height="64" alt="Block3" src="https://github.com/user-attachments/assets/d20caa17-7aff-4218-9d46-15a7202437d9" /> **Reinforced Wall**
+- Reinforced Wall
+<img width="64" height="64" alt="Block3" src="https://github.com/user-attachments/assets/d20caa17-7aff-4218-9d46-15a7202437d9" />
 
 ---
 
