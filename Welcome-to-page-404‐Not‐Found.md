@@ -5,6 +5,8 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 
 ## Game Picture
 
+<img width="512" height="256" alt="Example" src="https://github.com/user-attachments/assets/3f4c615f-f192-4d02-8b10-83a2d1725a24" />
+
 ## Team Members
 | Name | GitHub Account | Main Responsibilities |
 | :--- | :--- | :--- |
@@ -47,7 +49,7 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 
 ## Genre
 - Arcade / Top‑Down Shooter / Competitive Multiplayer
-- **PEGI Rating**: 7 (non‑realistic tank combat, no blood or explicit violence)
+- **PEGI Rating**: 7
 
 ## Similar Games
 - **Original Tank Trouble** (browser game) – the direct inspiration.
@@ -96,7 +98,8 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | **Shield** | Rebound bullets | 15 seconds |
 | **Speed Boost** | Increased movement speed | 10 seconds |
 | **Shotgun** | Fires 5 bullets in a spread | 10 shots |
-| **Explosive** | Increases bullets damage range | 10 shots |
+| **Explosive** | Smart explosions on proximity | 5 shots |
+| **Ghost Shell** | Allows the tank to pass through walls | 10 seconds |
 
 ### Game Objects & Events
 
@@ -158,7 +161,7 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 | :--- | :--- | :--- | :-- |
 | [MenuSong.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/MenuSong.wav) / [MenuSong.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/MenuSong.ogg) | Symphonic metal with orchestral influence. | Main menu, mode select | [pixabay.com](https://pixabay.com/es/music/rock-symphonic-metal-01-436328/) - "Symphonic Metal 01" by **vjgalaxy** |
 | [BattleSong.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/BattleSong.wav) / [BattleSong.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/BattleSong.ogg) | Intense, driving loop with mechanical beats. | During gameplay | [pixabay.com](https://pixabay.com/es/music/rock-symphonic-metal-01-436328/) - "Brass fanfare with timpani and winchimes, reverberated" by **u_ss015dykrt** |
-| [Win.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Win.wav) / [Win.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Win.ogg) | Short, triumphant brass. | Round win / match win screen | [Pixabay](https://pixabay.com/es/sound-effects/musical-brass-fanfare-with-timpani-and-winchimes-reverberated-146260/) - "Brass fanfare with timpani and winchimes, reverberated" by **u_ss015dykrt** |
+| [Win.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Win.wav) / [Win.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Win.ogg) | Short, triumphant brass. | Round win / match win screen | [pixabay.com](https://pixabay.com/es/sound-effects/musical-brass-fanfare-with-timpani-and-winchimes-reverberated-146260/) - "Brass fanfare with timpani and winchimes, reverberated" by **u_ss015dykrt** |
 
 ## Sound Effects
 | Sound | Description | Trigger Event | Source |
@@ -183,18 +186,28 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 
 ### 1. Tank Sprites
 * <img width="128" height="128" alt="Tank3" src="https://github.com/user-attachments/assets/ca341c81-4af4-4edb-bd9f-8f2c3ee5301c" />
+
 * <img width="128" height="128" alt="Tank6" src="https://github.com/user-attachments/assets/f61fb712-0070-4f8b-9137-5836862aad22" />
+
 * <img width="128" height="128" alt="Tank5" src="https://github.com/user-attachments/assets/c0b12a54-0ebe-4832-998f-5924d31f182c" />
 
 ### 2. Power‑up Sprites
-`Powerup_Sprites.png` (e.g., 256x128)
-- Icons for each power‑up: Rapid Fire (three bullets), Multi‑shot (three small circles), Shield (bubble), Speed (lightning bolt). Also include a generic “?” for random spawn indicator.
+- <img width="128" height="128" alt="Rapid Fire" src="https://github.com/user-attachments/assets/908c1f32-b0c7-4b79-8973-10d526eaeaa0" /> **Rapid Fire**
+
+- <img width="128" height="128" alt="Shield" src="https://github.com/user-attachments/assets/64e07735-d598-44b4-a477-3333694f3196" /> **Shield**
+
+- <img width="128" height="128" alt="Speed Boost" src="https://github.com/user-attachments/assets/777208c4-4795-4929-a041-1e8664cae5e3" /> **Speed Boost**
+
+- <img width="128" height="128" alt="Shotgun" src="https://github.com/user-attachments/assets/b3955453-9671-4a89-838b-b75dcef0c6f2" /> **Shotgun**
+
+- <img width="128" height="128" alt="Explosive" src="https://github.com/user-attachments/assets/7773b1b4-033a-48df-b3c0-9e9b592213fb" /> **Explosive**
+
+- <img width="128" height="128" alt="Ghost Shell" src="https://github.com/user-attachments/assets/0a8bb103-12b7-4a04-a27f-4ed2133a3b01" /> **Ghost Shell**
 
 ## Level Art
-`Arena_Tileset.png` (e.g., 512x512)
-- **Wall tiles**: 64x64 pixel square with metallic texture and rivets. Include undamaged, damaged (cracked), and almost‑destroyed variants if animated destruction is desired.
-- **Floor tiles**: Dark grey grid pattern.
+- <img width="64" height="64" alt="Block2" src="https://github.com/user-attachments/assets/b4b1751c-e5a2-416d-828a-b26d64615176" /> **Normal Wall**
 
+- <img width="64" height="64" alt="Block3" src="https://github.com/user-attachments/assets/d20caa17-7aff-4218-9d46-15a7202437d9" /> **Reinforced Wall**
 
 ---
 
