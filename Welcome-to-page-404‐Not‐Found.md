@@ -1,17 +1,18 @@
-# **Project 1: Tank Trouble**
+# **Project 1: Tomb of Mask**
 
 ### Short Description
 Tank Trouble is a fast‑paced arcade top‑down shooter where players command battle tanks inside destructible labyrinth arenas. Bullets ricochet off walls, power‑ups spawn randomly, and the environment evolves as walls are destroyed. Compete locally with up to four players in PvPvE or team battles. Simple controls hide deep strategic possibilities—master the ricochet, control power‑ups, and dominate the arena.
 
 ## Game Picture
 
-<img width="512" height="256" alt="Example" src="https://github.com/user-attachments/assets/3f4c615f-f192-4d02-8b10-83a2d1725a24" />
+
 
 ## Team Members
 | Name | GitHub Account | Main Responsibilities |
 | :--- | :--- | :--- |
 | Yixiang Lu| Renshengwuqu | Programming, Game Mechanics Implementation, Audio Integration, Sound Effects Sourcing |
 | Yan Wei Hao | yanweihao136699-art | Visual Asset Generation, UI/HUD Design, Sprite Creation |
+| Enzo |  |  |
 
 ## Index
 1. [General Analysis](#general-analysis)
@@ -116,18 +117,8 @@ Maps are **procedurally generated** each match, ensuring no two games play the s
 
 ## Controls
 - **Player 1**:
-    - Move: **W / S** (forward/backward), **A / D** (rotate left/right)
-    - Fire: **Q**
-- **Player 2**:
-    - Move: **Arrow Keys ↑/↓** (forward/backward), **←/→** (rotate)
-    - Fire: **SPACE**
-- **Player 3**:
-    - Move: **I / K** (forward/backward), **J / L** (rotate)
-    - Fire: **H**
-- **Player 4**:
-    - Move and Rotate: MOUSE
-    - Fire: **LEFT CLICK**
-- **Pause / Menu**: **5**
+    - Move: **Arrow Keys ↑/↓** (forward/backward), **←/→** (left/right)
+    - Break Wall: **SPACE**
 
 ---
 
