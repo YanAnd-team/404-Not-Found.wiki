@@ -12,7 +12,44 @@ Tomb of the Mask is a fast‑paced arcade game where players navigate through pr
 | Yixiang Lu | Renshengwuqu | Programming, Game Mechanics Implementation, Audio Integration, Sound Effects Sourcing |
 | Yan Wei Hao | yanweihao136699-art | Visual Asset Generation, UI/HUD Design, Sprite Creation |
 
+<br>
+
 ## Index
+- [General Analysis](#general-analysis)
+  - [Genre](#genre)
+  - [Similar Games](#similar-games)
+  - [Game History](#game-history)
+
+- [Design](#)
+  - [Narrative Structure](#narrative-structure)
+  - [Game Modes](#game-modes)
+    - [Level Mode](#level-mode)
+    - [Endless Mode](#endless-mode)
+  - [Gameplay Mechanics](#gameplay-mechanics)
+    - [Movement System](#movement-system)
+    - [Coins Collection](#coins-collection)
+    - [Power‑ups](#powerups)
+    - [Enemies and Obstacles](#enemies-and-obstacles)
+  - [Game Objects & Events](#game-objects-&-events)
+  - [Controls](#controls)
+
+- [UI](#ui)
+  - [Menu Workflow](#menu-workflow)
+  - [HUD Analysis](#hud-analysis)
+  - [UI Sprite Sheet](#ui-sprite-sheet)
+
+- [Audio](#audio)
+  - [Music](#music)
+  - [Sound Effects](#sound-effects)
+
+- [Art](#art)
+  - [Mood Analysis](#mood-analysis)
+  - [Sprite Sheets](#sprite-sheets)
+    - [Player Sprite](#player-sprite)
+    - [Power‑up Sprites](#powerup-sprites)
+  - [Level Art](#level-art)
+
+- [References](#references)
 
 ---
 
@@ -68,7 +105,7 @@ The player character enters a mysterious tomb and discovers a strange mask. Upon
 - Coins are the in‑game currency and points used to purchase masks, power‑ups, and upgrades.
 - Points contribute to score and, in Level Mode, unlock shields at level completion.
 
-### Power‑ups (Endless Mode)
+### Power‑ups
 | Power‑up | Effect | Notes |
 | :--- | :--- | :--- |
 | **Shield** | Protects player from one enemy hit for 30 seconds | Activated by pressing **Spacebar** while shield is available |
@@ -103,6 +140,8 @@ The player character enters a mysterious tomb and discovers a strange mask. Upon
 | | Exit Teleporter (Level Mode) | Player touches exit | Load next level |
 | **Controller** | Game Manager | Level start/end | Spawn player, initialize objects |
 | | | Player death | Deduct life, check continue/restart |
+
+<br>
 
 ## Controls
 - **Movement**: Press the **Arrow Keys** (↑, ↓, ←, →) to move in the corresponding direction.
@@ -146,15 +185,15 @@ The player character enters a mysterious tomb and discovers a strange mask. Upon
 | Track | Description | Scene | Source |
 | :--- | :--- | :--- | :-- |
 | [MenuSong.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/MenuSong.wav) / [MenuSong.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/MenuSong.ogg) | Symphonic metal with orchestral influence. | Main menu, mode select | [pixabay.com](https://pixabay.com/es/music/rock-symphonic-metal-01-436328/) - "Symphonic Metal 01" by **vjgalaxy** |
-| [BattleSong.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/BattleSong.wav) / [BattleSong.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/BattleSong.ogg) | Intense, driving loop with mechanical beats. | During gameplay | [pixabay.com](https://pixabay.com/es/music/rock-symphonic-metal-01-436328/) - "Brass fanfare with timpani and winchimes, reverberated" by **u_ss015dykrt** |
+| [InGameSong.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/BattleSong.wav) / [InGameSong.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/Music/BattleSong.ogg) | Intense, driving loop with mechanical beats. | During gameplay | [pixabay.com](https://pixabay.com/es/music/rock-symphonic-metal-01-436328/) - "Brass fanfare with timpani and winchimes, reverberated" by **u_ss015dykrt** |
 | [Win.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Win.wav) / [Win.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Win.ogg) | Short, triumphant brass. | Round win / match win screen | [pixabay.com](https://pixabay.com/es/sound-effects/musical-brass-fanfare-with-timpani-and-winchimes-reverberated-146260/) - "Brass fanfare with timpani and winchimes, reverberated" by **u_ss015dykrt** |
 
 ## Sound Effects
 | Sound | Description | Trigger Event | Source |
 | :--- | :--- | :--- | :-- |
-| [Move.wav] / [Move.ogg] | Quick "whoosh" sound. | Player presses an arrow key to move | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-8-bit-explosion1wav-14656/) - "Movement" by **freesound_community** |
-| [Collect_Coin.wav] / [Collect_Coin.ogg] | Slightly richer "ching". | Collecting a coin | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-coin-recieved-230517/) - "coin recieved" by **RibhavAgrawal** |
-| [PlayerDie.wav] / [PlayerDie.ogg] | Dense explosion | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-8-bit-explosion1wav-14656/) - "8-bit Explosion1.wav" by **freesound_community** |
+| [Move.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Movement.wav) / [Move.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Movement.ogg) | Quick "whoosh" sound. | Player presses an arrow key to move | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-8-bit-explosion1wav-14656/) - "Movement" by **freesound_community** |
+| [CollectCoin.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Coins.wav) / [CollectCoin.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/Coins.ogg) | Slightly richer "ching". | Collecting a coin | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-coin-recieved-230517/) - "coin recieved" by **RibhavAgrawal** |
+| [PlayerDie.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/PlayerDie.wav) / [PlayerDie.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/PlayerDie.ogg) | Dense explosion | Player collides with enemy | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-8-bit-explosion1wav-14656/) - "8-bit Explosion1.wav" by **freesound_community** |
 
 
 ---
@@ -168,12 +207,16 @@ The map adopts a pixel art style similar to Fireboy and Watergirl, but with rich
 
 ## Sprite Sheets
 
-### 2. Power‑up Sprites
+### Player Sprite
+- Player
+<img width="64" height="64" alt="忍者1下蹲" src="https://github.com/user-attachments/assets/f059bfd1-ba4a-4a5c-b548-33e6b30bfb99" />
+
+### Power‑up Sprites
 - Shield
 <img width="64" height="64" alt="Shield" src="https://github.com/user-attachments/assets/64e07735-d598-44b4-a477-3333694f3196" />
 
 - Freeze
-<img width="49" height="49" alt="Ice" src="https://github.com/user-attachments/assets/914e38fb-5822-42d7-a8b2-f608701c3c14" />
+<img width="64" height="64" alt="Ice" src="https://github.com/user-attachments/assets/914e38fb-5822-42d7-a8b2-f608701c3c14" />
 
 ## Level Art
 - Wall1
@@ -185,13 +228,16 @@ The map adopts a pixel art style similar to Fireboy and Watergirl, but with rich
 - Wall3
 <img width="64" height="64" alt="方块3" src="https://github.com/user-attachments/assets/0bcb84ab-15e8-4f5d-92f5-1a9685f2fad6" />
 
+- Hiden Spikes
+<img width="213" height="64" alt="尖刺陷阱待发状态" src="https://github.com/user-attachments/assets/bcf88aaf-84e1-4992-8f34-48c79029ab59" />
+
 ---
 
 <br>
 
 # References
-1. Wikipedia. Tomb of the Mask. https://fr.wikipedia.org/wiki/Tomb_of_the_Mask 
-2. Game Developer. Tomb of the Mask: Enemy Analysis. https://www.gamedeveloper.com/design/tomb-of-the-mask-enemy-analysis  
-3. Metacritic. Tomb of the Mask Reviews. https://www.metacritic.com/game/tomb-of-the-mask/  
-4. Northwestern University. Tomb of the Mask Blog Post. https://sites.northwestern.edu/mariamalkhulaifi/tomb-of-the-mask/  
+- Wikipedia. Tomb of the Mask: https://fr.wikipedia.org/wiki/Tomb_of_the_Mask 
+- Game Developer. Tomb of the Mask: Enemy Analysis: https://www.gamedeveloper.com/design/tomb-of-the-mask-enemy-analysis  
+- Metacritic. Tomb of the Mask Reviews: https://www.metacritic.com/game/tomb-of-the-mask/  
+- Northwestern University. Tomb of the Mask Blog Post: https://sites.northwestern.edu/mariamalkhulaifi/tomb-of-the-mask/  
 
