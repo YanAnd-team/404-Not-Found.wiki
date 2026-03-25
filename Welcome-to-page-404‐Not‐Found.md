@@ -79,7 +79,7 @@ The player character enters a mysterious tomb and discovers a strange mask. Upon
 | **Score Booster** | Adds 5 to the score multiplier | — |
 
 ### Enemies and Obstacles
-The game features 10 distinct enemies, each with unique behavior:
+The game features 7 distinct enemies, each with unique behavior:
 
 | Enemy | Behavior | Notes |
 | :--- | :--- | :--- |
@@ -121,32 +121,22 @@ The game features 10 distinct enemies, each with unique behavior:
 
 ## Menu Workflow
 
-<img width="512" height="512" alt="WorkFlow" src="https://github.com/user-attachments/assets/2da849e7-0477-442a-b9b1-18b406404007" />
 
 ## HUD Analysis
-- **Top‑Center**: Current round number.
-- **Bottom-Center**: Each Player's match score (e.g., 2–1)
-- **Power‑up Indicator**: When a player picks up a power‑up, an icon appears near their tank or in their status area with a duration bar.
+- **Top of Screen**: Current score, collected coins, level number
+- **Bottom of Screen**: Active power‑up indicators with duration bars
+- **During Gameplay**: Combo multiplier display, shield status (if active)
+- **Endless Mode**: Lava level indicator showing how close lava is to player
+- **Level Completion**: Star rating display (1–3 stars) showing performance
 
 ## UI Sprite Sheet
 - Start
-<img width="256" height="16" alt="UI1" src="https://github.com/user-attachments/assets/64855ef5-9e27-442d-a1cf-c7499a85fd66" /> 
 
 - Menu Settings
-<img width="256" height="16" alt="UI2" src="https://github.com/user-attachments/assets/84476d18-6147-49f8-b77c-ccc4fae5a83d" /> 
 
 - In-Game Settings
-<img width="64" height="64" alt="Setting" src="https://github.com/user-attachments/assets/2d49db34-09e9-471b-bc92-de7e560549d8" />
-
-- Single Player
-<img width="256" height="16" alt="UI4" src="https://github.com/user-attachments/assets/1f2989a6-dcbc-4ff3-9f96-b4e18790f527" />
-
-- Multiplayer
-<img width="256" height="20" alt="UI12" src="https://github.com/user-attachments/assets/c1fd588c-1a20-4351-b1c3-19b91712fe2f" />
 
 - Back
-<img width="256" height="27" alt="UI13" src="https://github.com/user-attachments/assets/109d1529-f7f8-4d1f-84ed-9f53b247314c" />
-
 
 
 ---
@@ -165,10 +155,10 @@ The game features 10 distinct enemies, each with unique behavior:
 ## Sound Effects
 | Sound | Description | Trigger Event | Source |
 | :--- | :--- | :--- | :-- |
-| [TankMove.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/TankMove.wav) / [TankMove.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/TankMove.ogg) | Continuous tread rumble. | While moving forward/backward | [mixkit.co](https://mixkit.co/free-sound-effects/tanks/) - "Very old war tank" |
-| [TankShot.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/TankShot.wav) / [TankShot.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/TankShot.ogg) | Deep “thump”. | Standard bullet fired | [soundbible.com](https://soundbible.com/909-Cannon.html) - "Cannon" by **nps.gov** |
-| [WallBreak.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/WallBreak.wav) / [WallBreak.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/WallBreak.ogg) | A mini-explosion. | Wall destroyed | [pixabay.com](https://pixabay.com/es/sound-effects/horror-explosion-with-debris-494320/) - "Explosion with Debris" by **DRAGON-STUDIO** |
-| [TankDie.wav](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/TankDie.wav) / [TankDie.ogg](https://github.com/YanAnd-team/404-Not-Found/raw/refs/heads/main/Source/SFX/TankDie.ogg) | Medium explosion. | Tank destroyed | [soundbible.com](https://soundbible.com/2075-RPG-Plus-Shrapnel.html) - "RPG Plus Shrapnel" by **Mike Koenig** |
+| Move.wav / Move.ogg | Quick "whoosh" sound. | Player presses an arrow key to move | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-8-bit-explosion1wav-14656/) - "Movement" by **freesound_community** |
+| Collect_Coin.wav / Collect_Coin.ogg | Slightly richer "ching". | Collecting a coin | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-coin-recieved-230517/) - "coin recieved" by **RibhavAgrawal** |
+| PlayerDie.wav / PlayerDie.ogg | Dense explosion | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-8-bit-explosion1wav-14656/) - "8-bit Explosion1.wav" by **freesound_community** |
+
 
 ---
 
@@ -177,46 +167,22 @@ The game features 10 distinct enemies, each with unique behavior:
 # Art
 
 ## Mood Analysis
-The art style combines industrial steel aesthetics with pixel art. The environment (walls, floors) uses a grayish, muted palette to emphasize a cold, metallic arena. Tanks and power‑ups feature brighter colors for contrast and readability. Power‑up icons are designed with a smooth outer circle and pixel‑art interior. 
+The map adopts a pixel art style similar to Fireboy and Watergirl, but with richer details. The stone textures have a mossy green hue, presenting the weathered texture of ancient stone buildings, and the overall color tone is rather subdued. The characters, enemies, and items lean towards a classic 8-bit pixel style, with simple shapes and distinct outlines, giving it a retro game feel. The combination of these two styles allows the game to retain a sense of nostalgia while creating an atmosphere of exploring ancient ruins.
 
 ## Sprite Sheets
 
-### 1. Tank Sprites
-* <img width="128" height="128" alt="Tank3" src="https://github.com/user-attachments/assets/ca341c81-4af4-4edb-bd9f-8f2c3ee5301c" />
-
-<br>
-
-* <img width="128" height="128" alt="Tank6" src="https://github.com/user-attachments/assets/f61fb712-0070-4f8b-9137-5836862aad22" />
-
-<br>
-
-* <img width="128" height="128" alt="Tank5" src="https://github.com/user-attachments/assets/c0b12a54-0ebe-4832-998f-5924d31f182c" />
-
 ### 2. Power‑up Sprites
-- Rapid Fire
-<img width="128" height="128" alt="Rapid Fire" src="https://github.com/user-attachments/assets/908c1f32-b0c7-4b79-8973-10d526eaeaa0" />
-
 - Shield
 <img width="128" height="128" alt="Shield" src="https://github.com/user-attachments/assets/64e07735-d598-44b4-a477-3333694f3196" />
 
-- Speed Boost
-<img width="128" height="128" alt="Speed Boost" src="https://github.com/user-attachments/assets/777208c4-4795-4929-a041-1e8664cae5e3" />
-
-- Shotgun
-<img width="128" height="128" alt="Shotgun" src="https://github.com/user-attachments/assets/b3955453-9671-4a89-838b-b75dcef0c6f2" />
-
-- Explosive
-<img width="128" height="128" alt="Explosive" src="https://github.com/user-attachments/assets/7773b1b4-033a-48df-b3c0-9e9b592213fb" /> 
-
-- Ghost Shell
-<img width="128" height="128" alt="Ghost Shell" src="https://github.com/user-attachments/assets/0a8bb103-12b7-4a04-a27f-4ed2133a3b01" />
-
 ## Level Art
-- Normal Wall
+- Wall1
 <img width="64" height="64" alt="Block2" src="https://github.com/user-attachments/assets/b4b1751c-e5a2-416d-828a-b26d64615176" />
 
-- Reinforced Wall
+- Wall2
 <img width="64" height="64" alt="Block3" src="https://github.com/user-attachments/assets/d20caa17-7aff-4218-9d46-15a7202437d9" />
+
+- Wall3
 
 ---
 
