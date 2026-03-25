@@ -4,15 +4,13 @@
 Tomb of the Mask is a fast‑paced arcade game where players navigate through procedurally generated vertical labyrinths. After finding a mysterious mask that grants the power to climb walls, you must use the **arrow keys** to dash through endless mazes, collect dots and coins, avoid deadly traps, and survive as long as possible. Simple keyboard controls hide deep strategic gameplay with two distinct modes: **Level Mode** and **Endless Mode**.
 
 ## Game Picture
-
-
+<img width="512" height="724" alt="地图" src="https://github.com/user-attachments/assets/ab69410f-a2de-4a1f-a5d2-ded7d086a708" />
 
 ## Team Members
 | Name | GitHub Account | Main Responsibilities |
 | :--- | :--- | :--- |
 | Yixiang Lu | Renshengwuqu | Programming, Game Mechanics Implementation, Audio Integration, Sound Effects Sourcing |
 | Yan Wei Hao | yanweihao136699-art | Visual Asset Generation, UI/HUD Design, Sprite Creation |
-| Enzo |  |  |
 
 ## Index
 
@@ -27,8 +25,8 @@ Tomb of the Mask is a fast‑paced arcade game where players navigate through pr
 - **PEGI Rating**: 7
 
 ## Similar Games
-- **Original Tank Trouble** (browser game) – the direct inspiration.
-- **Battle City** – classic tank shooter with maze levels.
+- **Tomb of Mask** – the inspired game
+- **Pac‑Man** – maze navigation and dot collection
 
 ## Game History
 - **Original Creators**: Tomb of the Mask was developed by **Happymagenta** (a small team led by developer Shelzy and a group of artists) and published by **Playgendary**.
@@ -75,11 +73,8 @@ The player character enters a mysterious tomb and discovers a strange mask. Upon
 | :--- | :--- | :--- |
 | **Shield** | Protects player from one enemy hit for 30 seconds | Activated by pressing **Spacebar** while shield is available |
 | **Freeze** | Freezes the labyrinth and most enemies | Lava stops rising but still kills on contact; some enemies unaffected |
-| **Magnet** | Attracts nearby points and coins to the player | — |
-| **Score Booster** | Adds 5 to the score multiplier | — |
 
 ### Enemies and Obstacles
-The game features 7 distinct enemies, each with unique behavior:
 
 | Enemy | Behavior | Notes |
 | :--- | :--- | :--- |
@@ -102,7 +97,7 @@ The game features 7 distinct enemies, each with unique behavior:
 | | Stars | Player touches star | Add to level star collection |
 | **Power‑ups** | Power‑up icon | Player touches power‑up | Apply temporary effect |
 | **Enemies** | Various (7 types) | Collision with player | Player death |
-| | | Timer‑based and triggered actions | Move/shoot according to behavior pattern |
+| | | Timer‑based actions | Move/shoot according to behavior pattern |
 | **Environment** | Lava (Endless) | Timer increments | Lava level rises |
 | | | Lava reaches player | Player death |
 | | Exit Teleporter (Level Mode) | Player touches exit | Load next level |
@@ -121,6 +116,7 @@ The game features 7 distinct enemies, each with unique behavior:
 
 ## Menu Workflow
 
+<img width="512" height="512" alt="WorkFlow" src="https://github.com/user-attachments/assets/b9b7bbc8-e4d1-4b19-989d-e7005b729a5c" />
 
 ## HUD Analysis
 - **Top of Screen**: Current score, collected coins, level number
@@ -130,13 +126,14 @@ The game features 7 distinct enemies, each with unique behavior:
 - **Level Completion**: Star rating display (1–3 stars) showing performance
 
 ## UI Sprite Sheet
-- Start
-
 - Menu Settings
+<img width="256" height="64" alt="UI11" src="https://github.com/user-attachments/assets/48b107a5-0dc2-4a5f-bdee-43a1e364ef1e" />
 
 - In-Game Settings
+<img width="64" height="64" alt="设置齿轮" src="https://github.com/user-attachments/assets/04a87ac4-1f74-4bc7-8998-595af146532d" />
 
 - Back
+<img width="128" height="64" alt="UI1" src="https://github.com/user-attachments/assets/f375ffc8-0beb-428d-a87b-1919d9196373" />
 
 
 ---
@@ -155,9 +152,9 @@ The game features 7 distinct enemies, each with unique behavior:
 ## Sound Effects
 | Sound | Description | Trigger Event | Source |
 | :--- | :--- | :--- | :-- |
-| Move.wav / Move.ogg | Quick "whoosh" sound. | Player presses an arrow key to move | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-8-bit-explosion1wav-14656/) - "Movement" by **freesound_community** |
-| Collect_Coin.wav / Collect_Coin.ogg | Slightly richer "ching". | Collecting a coin | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-coin-recieved-230517/) - "coin recieved" by **RibhavAgrawal** |
-| PlayerDie.wav / PlayerDie.ogg | Dense explosion | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-8-bit-explosion1wav-14656/) - "8-bit Explosion1.wav" by **freesound_community** |
+| [Move.wav] / [Move.ogg] | Quick "whoosh" sound. | Player presses an arrow key to move | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-8-bit-explosion1wav-14656/) - "Movement" by **freesound_community** |
+| [Collect_Coin.wav] / [Collect_Coin.ogg] | Slightly richer "ching". | Collecting a coin | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-coin-recieved-230517/) - "coin recieved" by **RibhavAgrawal** |
+| [PlayerDie.wav] / [PlayerDie.ogg] | Dense explosion | [pixabay.com](https://pixabay.com/es/sound-effects/pel%c3%adculas-y-efectos-especiales-8-bit-explosion1wav-14656/) - "8-bit Explosion1.wav" by **freesound_community** |
 
 
 ---
@@ -173,21 +170,28 @@ The map adopts a pixel art style similar to Fireboy and Watergirl, but with rich
 
 ### 2. Power‑up Sprites
 - Shield
-<img width="128" height="128" alt="Shield" src="https://github.com/user-attachments/assets/64e07735-d598-44b4-a477-3333694f3196" />
+<img width="64" height="64" alt="Shield" src="https://github.com/user-attachments/assets/64e07735-d598-44b4-a477-3333694f3196" />
+
+- Freeze
+<img width="49" height="49" alt="Ice" src="https://github.com/user-attachments/assets/914e38fb-5822-42d7-a8b2-f608701c3c14" />
 
 ## Level Art
 - Wall1
-<img width="64" height="64" alt="Block2" src="https://github.com/user-attachments/assets/b4b1751c-e5a2-416d-828a-b26d64615176" />
+<img width="64" height="64" alt="方块1" src="https://github.com/user-attachments/assets/1d2214de-80bd-4c9b-9afd-71036e775811" />
 
 - Wall2
-<img width="64" height="64" alt="Block3" src="https://github.com/user-attachments/assets/d20caa17-7aff-4218-9d46-15a7202437d9" />
+<img width="64" height="64" alt="方块2" src="https://github.com/user-attachments/assets/e95c9e0b-503a-4a30-8c1a-c8bb8b54c895" />
 
 - Wall3
+<img width="64" height="64" alt="方块3" src="https://github.com/user-attachments/assets/0bcb84ab-15e8-4f5d-92f5-1a9685f2fad6" />
 
 ---
 
 <br>
 
 # References
-- Original Tank Trouble (Flash game, 2007) – Mads Purup & Mads Beier.
-- History of Tank Trouble: https://tanktrouble-tank-game.fandom.com/wiki/TankTrouble
+1. Wikipedia. Tomb of the Mask. https://fr.wikipedia.org/wiki/Tomb_of_the_Mask 
+2. Game Developer. Tomb of the Mask: Enemy Analysis. https://www.gamedeveloper.com/design/tomb-of-the-mask-enemy-analysis  
+3. Metacritic. Tomb of the Mask Reviews. https://www.metacritic.com/game/tomb-of-the-mask/  
+4. Northwestern University. Tomb of the Mask Blog Post. https://sites.northwestern.edu/mariamalkhulaifi/tomb-of-the-mask/  
+
