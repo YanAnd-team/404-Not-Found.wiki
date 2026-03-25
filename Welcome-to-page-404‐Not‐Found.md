@@ -1,7 +1,7 @@
 # **Project 1: Tomb of Mask**
 
 ### Short Description
-Tank Trouble is a fast‑paced arcade top‑down shooter where players command battle tanks inside destructible labyrinth arenas. Bullets ricochet off walls, power‑ups spawn randomly, and the environment evolves as walls are destroyed. Compete locally with up to four players in PvPvE or team battles. Simple controls hide deep strategic possibilities—master the ricochet, control power‑ups, and dominate the arena.
+Tomb of the Mask is a fast‑paced arcade game where players navigate through procedurally generated vertical labyrinths. After finding a mysterious mask that grants the power to climb walls, you must use the **arrow keys** to dash through endless mazes, collect dots and coins, avoid deadly traps, and survive as long as possible. Simple keyboard controls hide deep strategic gameplay with two distinct modes: **Level Mode** and **Endless Mode**.
 
 ## Game Picture
 
@@ -10,37 +10,11 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 ## Team Members
 | Name | GitHub Account | Main Responsibilities |
 | :--- | :--- | :--- |
-| Yixiang Lu| Renshengwuqu | Programming, Game Mechanics Implementation, Audio Integration, Sound Effects Sourcing |
+| Yixiang Lu | Renshengwuqu | Programming, Game Mechanics Implementation, Audio Integration, Sound Effects Sourcing |
 | Yan Wei Hao | yanweihao136699-art | Visual Asset Generation, UI/HUD Design, Sprite Creation |
 | Enzo |  |  |
 
 ## Index
-1. [General Analysis](#general-analysis)
-    * [Genre](#genre)
-    * [Similar Games](#similar-games)
-    * [Game History](#game-history)
-2. [Design](#design)
-    * [Narrative Structure](#narrative-structure)
-    * [Arena Design](#arena-design)
-    * [Gameplay Mechanics](#gameplay-mechanics)
-      * [Core Rules](#core-rules)
-      * [Power‑ups](#powerups)
-      * [Game Objects & Events](#game-objects--events)
-    * [Controls](#controls)
-3. [UI](#ui)
-    * [Menu Workflow](#menu-workflow)
-    * [HUD Analysis](#hud-analysis)
-    * [UI Sprite Sheet](#ui-sprite-sheet)
-4. [Audio](#audio)
-    * [Music](#music)
-    * [Sound Effects](#sound-effects)
-5. [Art](#art)
-    * [Mood Analysis](#mood-analysis)
-    * [Sprite Sheets](#sprite-sheets)
-      * [Tank Sprites](#1-tank-sprites)
-      * [Power‑up Sprites](#2-powerup-sprites)
-    * [Level Art](#level-art)
-6. [References](#references)
 
 ---
 
@@ -49,7 +23,7 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 # General Analysis
 
 ## Genre
-- Arcade / Top‑Down Shooter / Competitive Multiplayer
+- Arcade / Action / Endless Runner
 - **PEGI Rating**: 7
 
 ## Similar Games
@@ -57,8 +31,11 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 - **Battle City** – classic tank shooter with maze levels.
 
 ## Game History
-- **Original Creators**: The original *Tank Trouble* was created by Danish developer **Mads Purup** and released in **December 2007** as a Flash browser game. It became a worldwide hit on platforms like Y8 due to its simple yet addictive ricochet‑based combat.
-- **Evolution**: Over the years, fan versions and sequels, such as Tank Trouble 2, have added new weapons and multiplayer modes. **Tank Trouble: Steel Arena** is a reimagining that expands the concept with destructible environments, local support for up to four players, team modes, and procedurally generated arenas, all while keeping the core ricochet mechanic intact.
+- **Original Creators**: Tomb of the Mask was developed by **Happymagenta** (a small team led by developer Shelzy and a group of artists) and published by **Playgendary**.
+- **Release Date**: First released on **February 9, 2016** for iOS, followed by Android in September 2016.
+- **Platforms**: iOS, Android, Nintendo Switch. The PC version presented here is a faithful adaptation using keyboard controls.
+- **Success**: The game has been downloaded over 900 million times and generated over $200 million in revenue as of 2021.
+- **Legacy**: Known for its polished controls, retro pixel art style, and addictive arcade gameplay. The game features both a **Level Mode** and **Endless Mode**.
 
 ---
 
@@ -67,58 +44,74 @@ Tank Trouble is a fast‑paced arcade top‑down shooter where players command b
 # Design
 
 ## Narrative Structure
-The game has no elaborate story. Players are tank commanders competing in a military training simulation called the *Steel Arena*. The arenas are procedurally generated labyrinths designed to test combat skills. The only two “characters” are the AI‑controlled opponent (in single‑player) or the other human players. Victory is determined by skill and adaptability.
+The player character enters a mysterious tomb and discovers a strange mask. Upon wearing it, they gain the extraordinary ability to **climb walls** with ease and speed. This marks the beginning of an endless adventure through procedurally generated vertical labyrinths. The game has no complex storyline—the focus is purely on fast reflexes, survival, and achieving high scores.
 
-## Arena Design
-Maps are **procedurally generated** each match, ensuring no two games play the same. Generation parameters include:
-- **Maze complexity** (open areas vs. narrow corridors).
-- **Wall density** and initial destructibility.
-- **Spawn points** for players and power‑ups.
+## Game Modes
 
-**Arena Features:**
-- **Walls** have health points. They can be destroyed after sustaining enough bullet hits, changing the battlefield layout dynamically.
-- **Random power‑up spawns** appear at regular intervals in unoccupied cells.
-- The arena is enclosed; bullets bounce indefinitely until they time out.
+### Level Mode
+- **Structure**: Level‑based progression.
+- **Objective**: Collect all dots and stars in each level, then find the exit teleporter to advance.
+- **Star Rating**: Each level has a 3‑star rating system based on performance.
+- **Difficulty**: New enemies and traps are introduced gradually, with simple tutorials for each new mechanic.
+
+### Endless Mode
+- **Structure**: Infinite procedurally generated vertical labyrinth.
+- **Mechanic**: Lava rises from the bottom of the screen, forcing the player to constantly move upward.
+- **Objective**: Survive as long as possible while collecting coins. The game ends when lava touches the player.
 
 ## Gameplay Mechanics
 
-### Core Rules
-1.  **Movement**: Tanks use **hull steering**. Left/right rotates the hull; up/down moves forward/backward in the direction the cannon points. This realistic control scheme adds depth.
-2.  **Combat**: Firing a bullet that ricochets off walls. Bullets disappear after a set time/distance. A tank is destroyed if hit by any bullet (including its own after a rebound).
-3.  **Destructible Environment**: Each wall segment has health. When reduced to zero, the wall is removed, opening new paths.
-4.  **Power‑ups**: Randomly spawn. Picking one grants a temporary advantage (see below).
-5.  **Collision**:
-    - Tanks cannot pass through walls.
-    - Friendly fire is **always on** – a bullet can hit any tank, including the shooter after a rebound.
-6.  **Round System**: Matches are played in rounds. The first player/team to win a set number of rounds (e.g., best of 5) wins the match.
+### Movement System
+- **Control**: Press one of the **arrow keys** (↑, ↓, ←, →) to move in that direction.
+- **Inertia**: The character has momentum and cannot change direction until hitting a wall or obstacle.
+- **Wall Climbing**: After obtaining the mask, the character can stick to and scale walls freely.
 
-### Power‑ups
-| Power‑up | Effect | Duration |
+### Coins Collection
+- Coins are the in‑game currency and points used to purchase masks, power‑ups, and upgrades.
+- Points contribute to score and, in Level Mode, unlock shields at level completion.
+
+### Power‑ups (Endless Mode)
+| Power‑up | Effect | Notes |
 | :--- | :--- | :--- |
-| **Rapid Fire** | Increased firing rate | 10 seconds |
-| **Shield** | Rebound bullets | 15 seconds |
-| **Speed Boost** | Increased movement speed | 10 seconds |
-| **Shotgun** | Fires 5 bullets in a spread | 10 shots |
-| **Explosive** | Smart explosions on proximity | 5 shots |
-| **Ghost Shell** | Allows the tank to pass through walls | 10 seconds |
+| **Shield** | Protects player from one enemy hit for 30 seconds | Activated by pressing **Spacebar** while shield is available |
+| **Freeze** | Freezes the labyrinth and most enemies | Lava stops rising but still kills on contact; some enemies unaffected |
+| **Magnet** | Attracts nearby points and coins to the player | — |
+| **Score Booster** | Adds 5 to the score multiplier | — |
 
-### Game Objects & Events
+### Enemies and Obstacles
+The game features 10 distinct enemies, each with unique behavior:
+
+| Enemy | Behavior | Notes |
+| :--- | :--- | :--- |
+| **Spikes** | Kill on contact | Basic hazard |
+| **Hidden Spikes** | Extend spikes only after player steps on them | Requires quick movement |
+| **Lava** | Rises gradually; kills on contact | Main threat in Endless Mode |
+| **Ghost** | Moves horizontally or vertically in fixed patterns | — |
+| **Gun Trap** | Shoots deadly arrows in one direction | — |
+| **Puffer Fish** | Inflates and becomes deadly on contact | Harmless when inactive |
+| **Circular Saw** | Pursues player once activated | — |
+
+## Game Objects & Events
 
 | Category | Object | Events | Actions |
 | :--- | :--- | :--- | :--- |
-| **Player** | Tank (controllable) | Key press (move/rotate) | Update position/rotation, play movement sound |
-| | | Fire key pressed | Create bullet at cannon position, play shot sound |
-| **Non‑Player** | AI Tank (single‑player) | Update per frame | Pathfind, aim, fire based on AI logic |
-| **Arena** | Wall | Bullet collides | Reduce wall health; if health ≤0, remove wall and play destruction effect; else bounce bullet |
-| **Items** | Power‑up spawner | Timer elapsed | Spawn random power‑up at random empty location |
-| | Power‑up pickup | Tank touches power‑up | Apply effect to tank, despawn power‑up |
-| **Controller** | Game Manager | Round start/end | Manage score, respawn tanks, reset arena |
-| | Round Manager | Tank destroyed | Increase opponent score, check win condition, start next round if needed |
+| **Player** | Masked Character | Arrow key pressed | Move in chosen direction until hitting wall |
+| | | Spacebar pressed (shield equipped) | Activate shield protection |
+| | | Collision with enemy | Trigger death animation, lose life |
+| **Collectibles** | Coins | Player touches coin | Add to coin total increase score by 1 |
+| | Stars | Player touches star | Add to level star collection |
+| **Power‑ups** | Power‑up icon | Player touches power‑up | Apply temporary effect |
+| **Enemies** | Various (7 types) | Collision with player | Player death |
+| | | Timer‑based and triggered actions | Move/shoot according to behavior pattern |
+| **Environment** | Lava (Endless) | Timer increments | Lava level rises |
+| | | Lava reaches player | Player death |
+| | Exit Teleporter (Level Mode) | Player touches exit | Load next level |
+| **Controller** | Game Manager | Level start/end | Spawn player, initialize objects |
+| | | Player death | Deduct life, check continue/restart |
 
 ## Controls
-- **Player 1**:
-    - Move: **Arrow Keys ↑/↓** (forward/backward), **←/→** (left/right)
-    - Break Wall: **SPACE**
+- **Movement**: Press the **Arrow Keys** (↑, ↓, ←, →) to move in the corresponding direction.
+  - The player will move in the chosen direction until hitting a wall or obstacle (inertia‑based movement, same as the original game).
 
 ---
 
